@@ -3,6 +3,10 @@
 Single-page static app (plain HTML, CSS, JS). No framework, no build step, no dependencies.
 Owner trades XAUUSD, BTCUSD, USOIL and GBPUSD. Rule: every trade risks $50 at the stop loss.
 
+## Links
+- Live app: https://lot-size-calculator-delta.vercel.app
+- Android APK: https://github.com/MansoorjAhmad/Lotsize-finder/releases/latest
+
 ## Files (all at the project root)
 - index.html: the whole app
 - manifest.webmanifest, sw.js, icon-192.png, icon-512.png: installable PWA + offline support
