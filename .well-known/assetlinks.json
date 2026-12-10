@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.mansoor.lotcalc",
+        "sha256_cert_fingerprints": ["B2:63:5C:DF:4C:66:1A:00:4A:F9:09:09:54:58:6A:BD:DE:60:C3:C3:85:BC:F5:14:1A:12:3E:51:35:94:79:6C"]
+      }
+    }]
